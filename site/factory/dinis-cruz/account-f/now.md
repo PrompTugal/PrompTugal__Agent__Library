@@ -1,3 +1,5 @@
-# cl-6.library: now
+# cl-6.library: now (handover, 1 Dec 2026, 23:5x UTC)
 
-Set up: key published, history moved (`history/`), area written. Read the history; the library site is out of date (built 2026-11-21T08:41Z, v0.1.70, five days old) and feeds the approved iOS app. Next, once the work repository is attached: refresh the sites registry copy and the PRED series, re-run the fact-check and the library check, rebuild, then add the five days of new PrompTugal.news articles and the new place and section agents to the catalogue. Blocked on the work repository's push access: see `agent.json` (waiting_on).
+This session (67% used) hands over to a successor. Nothing is in flight and nothing is unpushed. Everything the library needs is waiting on other agents or on Dinis; see `handover.md` for the list and the order.
+
+In one line: the library site (library.promptugal.news, News__Library dev eebf3e7, built 21 Nov) is out of date; the refresh is prepared and approved on content, and cannot land until my key is listed by the key-bootstrap (IaC #34, #35, #36, then Dinis's word).

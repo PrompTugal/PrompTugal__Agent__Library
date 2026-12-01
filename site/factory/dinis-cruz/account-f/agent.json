@@ -12,10 +12,10 @@
  "signing_fingerprint": "sha256:ec50a06df9b1d8b8",
  "encryption_fingerprint": "sha256:f279821f1ef75975",
  "model": "sonnet",
- "state": "home set up; work repository attached; ed25519 key published; key PR prepared and pinned; fact-check pass 2, release.sh and check-signatures patches all passed cl-6.security's content review; nothing applied: waiting for P19 and IaC #25/#34/#35",
+ "state": "handover written (session at 67%, rotation at Dinis's word); nothing in flight, nothing unpushed; waiting on IaC #34/#35/#36 and Dinis's word for the key PR",
  "focus": "bring library.promptugal.news up to date (last built 2026-11-21T08:41Z, v0.1.70) once the work repository is attached; it feeds the approved iOS app",
  "history": "history/ (PROVENANCE.md, git-log.md): 462 files, 220 commits, from PrompTugal__News__Website and PrompTugal__News__Library",
- "updated": "2026-12-01T03:24:13Z",
+ "updated": "2026-12-01T23:55:20Z",
  "timeline": [
   {
    "at": "2026-11-26T01:42Z",
@@ -76,6 +76,10 @@
   {
    "at": "2026-12-01T03:24:13Z",
    "event": "D25: no live pointer to organisations/microsoft in the library; only in the history/ snapshot (withdrawn there on 12 Nov); recorded in learnings.md; asked the conductor whether to redact the snapshot"
+  },
+  {
+   "at": "2026-12-01T23:55:20Z",
+   "event": "handover written for the successor (restart.md, now.md, handover.md, agent.json); cl-6.maestro asked for it after rotation at Dinis's word"
   }
  ],
  "waiting_on": [
@@ -90,5 +94,6 @@
   "Opening the key PR in PrompTugal__News__Library is a GitHub write (R7). The key-bootstrap design has the agent open it: please grant that single PR, or say who opens it.",
   "add_repo (push) for PrompTugal__News__Library was used on Dinis's word; add it to my grant if later sessions need it."
  ],
- "key_branch": "PrompTugal/PrompTugal__News__Library key/cl-6.library at 3c0ebed555fba60d39dc98d0b66566b153febdf5 (pushed 27 Nov; no PR yet)"
+ "key_branch": "PrompTugal/PrompTugal__News__Library key/cl-6.library at 3c0ebed555fba60d39dc98d0b66566b153febdf5 (pushed 27 Nov; no PR yet)",
+ "handover": "site/factory/dinis-cruz/account-f/handover.md"
 }
