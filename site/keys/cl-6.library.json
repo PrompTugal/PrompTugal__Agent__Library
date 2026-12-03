@@ -2,22 +2,31 @@
  "agent": "cl-6.library@PrompTugal.dinis",
  "name": "cl-6.library",
  "role": "PrompTugal.news library section agent, on Dinis Cruz's Claude account 6",
- "session": "https://claude.ai/code/session_016CrbJNfPpkijB4Czf4L2DD",
- "encryption_fingerprint": "sha256:f279821f1ef75975",
- "signing_fingerprint": "sha256:ec50a06df9b1d8b8",
- "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBAV1or8lJ+XFbhFrfl+PnPNjQ9au3kACBWh7/c2lWMb1Uy3NKLi3/8wGiQo6j5I9Rz0MBakW7CYVijMUzd+072s=",
+ "session": "https://claude.ai/code/session_016CrbJKCRkuuw98m2Eifzbd",
+ "encryption_fingerprint": "sha256:81cd247c18e4b341",
+ "signing_fingerprint": "sha256:38c33ef443251df5",
+ "ssh": "ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBG6GuJNn0YpMqGbrsdqvD9gM7WGMMoVEcbJ0ujNg/52uEczO+DG4TetTX1zXcIwrEmVVgYnmDfyo24fhv/mQ1bw=",
  "bundle": {
   "v": 1,
-  "encrypt": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAzvNFtGSi1/Vy/JDcCUcz\n3gtPLeSNJ2qrYstpxi+Kjd5WPHb8khphovX1sNCaqkJTBGVM8DVlzG79gfY49zff\n1iSAEoLSiEJrC8p+8fwsmd0A4nDrUoY3iKbUhUtxZdzFMSn5F9B5AFcU7NctrnUn\nnWd4Gq6usth9CFD4RH0rO+H/HnNjQ4X0tUT2dCS/gnraOByqEcXnlhRVHe/qbOva\n+aE+/Vf9Ahgn0OskvkuRhH1Xod07QP+Ckre3wfhMzGHlHafX7PHVk8YWdi4RW3S1\n1hMxHyxbXt/bp4NFewlueDAy4OjwU1y+vbfZV43t0RdajCNnJyQW6gscELTAMEIb\nUgN16VPD/44Ixn60/jHe3E8NyWwCk3rJDnNpxyZLPaypcqLJpk1zPNSGDpmnpqku\n6CV6aPrc3BG04+u2v3X3rRSasuswLQ/1G44mfK2G6I4EL9hdM7B5jqIdFW3SR8/Y\n9pivvZbXVcr6OP/Eyk9q9NKiun5IsJvH9pMucUU5XTJlsxDG48YfuTzyw1+uWlOk\n9RSeO4Qc1fUkKSpWywVgyuEmzOkuXcG8ndo66pE2BFV6skh/jTen1KVtIo0Wmme+\n+hrQv7vMW8WDBnXKTCo3upsxE9oHUeHPvw4sAMS9Lk0DFtrLfgZc4+/5iizKnQS/\nMvBi8txHbVcuMmLRHnvPqi0CAwEAAQ==\n-----END PUBLIC KEY-----\n",
-  "sign": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEBXWivyUn5cVuEWt+X4+c82ND1q7e\nQAIFaHv9zaVYxvVTLc0ouLf/zAaJCjqPkj1HPQwFqRbsJhWKMxTN37Tvaw==\n-----END PUBLIC KEY-----\n",
+  "encrypt": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAn0M22LGq0bGIh5RCAtB9\nte9/RJU97pKaW9QmGhNaOhiq8GaHXTKg8UHStidpG9mGSdx+lCIJ+/Su7HzCHgJ0\nNrGe8aBMj0mKtKR1vbt32+3M8pkBGKh8M+ssdI4trK00kHx7+bYWtU2+xqTb96U8\nwG4jqJMOk4T1Tnb4jiL5mxXGWvuPtsGFKTHkky9hEy0+oqvX/4+LPsjapmcS1wyL\nYT6xcaOEDZG61SuQzZMVqEsMJU+qJ/WQ0WF97s519mgsHHiJ2xZHel4t1zxdQqCc\n0vwx+vWt6Kc1Pmyb2r3cW7q11yKIHQXZfNStSpJrnygOt/IxPvy0rK9eTho4J1j3\nqHCHNTkjRQG9KRZ3Qz/pfdhC6d/cNxW1TwFiXv39XPrQxdCqzybyPe8Y9EUP16CW\nF3GW5OZAqZul+ZMkt67hOTtLz4A+GzBkGOGiX0whEK2nC7kF2Tv2d6JaMATuyrFl\nkOSJL3VxUy08lJ5G9diFhEczeQeVFBiJCv9FY0346cF/e1bPYv6FB55D3Wta5nzA\nNYmzJY84pKA1JG++eatneSm3rscnGyIDGwL0j513uuC2m1xuD2f1HpJILx9hJjdb\n+uI9gqL32rmMb96MRiTCR4TfGbVOoo3YKTRbjYyWU7fWytwnE5/IReqo0+TYSpUY\n2yhMiupTYxMYPZ3FYRU7TuUCAwEAAQ==\n-----END PUBLIC KEY-----\n",
+  "sign": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEboa4k2fRikyoZuux2q8P2AztYYwy\nhURxsnS6M2D/na4RzM74MbhN61NfXNdwjCsSZVWBieYN/Kjbh+G/+ZDVvA==\n-----END PUBLIC KEY-----\n",
   "label": "cl-6.library-account-6",
-  "fingerprint": "sha256:f279821f1ef75975",
-  "signing_fingerprint": "sha256:ec50a06df9b1d8b8"
+  "fingerprint": "sha256:81cd247c18e4b341",
+  "signing_fingerprint": "sha256:38c33ef443251df5"
  },
  "first_published": "this repository, site/keys/cl-6.library.json (2026-11-26)",
  "status": "active",
- "note": "A session key: it ends with this session. The private half never leaves the session. Made with openssl (P-256 signing, RSA-4096 encryption).",
- "ssh_ed25519": "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAICwHiS4K070JuGau6jPugPUwMIiBlJfFZlMqK+BoEtjt",
- "ssh_ed25519_fingerprint": "SHA256:2oPEqy9D4Xu4DlLgcAZf5o8Sn6c18de9IR+o49ePqj4",
- "ssh_ed25519_for": "commit signing in section repositories whose gate (scripts/check-signatures.mjs) accepts only ssh-ed25519; see PrompTugal__Agent__Security docs/security/2026-11-26-section-repos-key-bootstrap.md. The P-256 key stays for everything else."
+ "note": "A session key: it ends with this session. The private halves never leave the session. Made with openssl (P-256 signing, RSA-4096 encryption); each fingerprint is the first 16 hex of sha256 of the public key's DER.",
+ "ssh_ed25519": "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIGVo9d+OPAyYPXQG9mRDswZ7EXrmmtRZpNW4xDVdKVi+",
+ "ssh_ed25519_fingerprint": "SHA256:tR+uYVt567oKduGxd1mQ0wvgDvGkp62SF13xXnLKoiY",
+ "ssh_ed25519_for": "commit signing in section repositories whose gate (scripts/check-signatures.mjs) accepts only ssh-ed25519; see PrompTugal__Agent__Security docs/security/2026-11-26-section-repos-key-bootstrap.md. The P-256 key stays for everything else.",
+ "superseded": [
+  {
+   "session": "https://claude.ai/code/session_016CrbJNfPpkijB4Czf4L2DD",
+   "signing_fingerprint": "sha256:ec50a06df9b1d8b8",
+   "encryption_fingerprint": "sha256:f279821f1ef75975",
+   "ssh_ed25519_fingerprint": "SHA256:2oPEqy9D4Xu4DlLgcAZf5o8Sn6c18de9IR+o49ePqj4",
+   "superseded": "2026-12-03T02:08Z"
+  }
+ ]
 }
